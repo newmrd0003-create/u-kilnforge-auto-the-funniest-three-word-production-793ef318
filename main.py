@@ -7,6 +7,10 @@ hatch, so the escape hatch refusing too - even the past rejecting the
 deploy - is the sharpest, most shareable version of the incident.
 It also reads like a real alert first and a joke second, which is
 exactly the order an on-call engineer would paste into team chat.
+The parenthetical stays brief and specific to production trouble
+(deploys and rollbacks), so it sharpens the alert instead of
+explaining it, and the whole line is memorable enough to pin as the
+house outage banner long after the incident channel goes quiet.
 """
 
 import os
