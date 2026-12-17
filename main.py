@@ -5,6 +5,8 @@ Exactly three words before the parenthesis, one line, well under the
 140-character gate. The joke: a rollback is supposed to be the escape
 hatch, so the escape hatch refusing too - even the past rejecting the
 deploy - is the sharpest, most shareable version of the incident.
+It also reads like a real alert first and a joke second, which is
+exactly the order an on-call engineer would paste into team chat.
 """
 
 import os
